@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.2 (2026-11-30)
+
+Accepts `@profullstack/x402-gateway` 0.19 and 0.20. A site on gateway 0.20 with
+throttle 0.5.1 got a second, nested 0.18 copy, and TypeScript sites failed to
+build: the site's `Gateway` was not assignable to the throttle's own (`exempt`
+returns `boolean | Promise<boolean>` since gateway 0.18.3). No code change.
+
 ## 0.5.1 (2026-11-22)
 
 **Security.** `exempt` no longer applies to brute-force guard rules (`guard: true`,
