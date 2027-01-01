@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.3 (2027-01-01)
+
+Accepts `@profullstack/x402-gateway` 0.21 to 0.25. With 0.5.2 a site on a newer
+gateway got a second, nested 0.20 copy. No code change.
+
 ## 0.5.2 (2026-11-30)
 
 Accepts `@profullstack/x402-gateway` 0.19 and 0.20. A site on gateway 0.20 with
